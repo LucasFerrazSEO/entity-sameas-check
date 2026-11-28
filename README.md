@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](README.pt-BR.md)
+**English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md)
 
 # entity-sameas-check
 
@@ -22,6 +22,8 @@ The tool prints its report in Brazilian Portuguese.
 - [FAQ](#faq)
 - [Limitations](#limitations)
 - [Methodology](#methodology)
+- [Learn more](#learn-more)
+- [Related repositories](#related-repositories)
 - [Contributing](#contributing)
 - [Author](#author)
 - [License](#license)
@@ -234,6 +236,24 @@ entities of [lucasferrazseo.com](https://lucasferrazseo.com) and
 deleted Wikidata item that kept being listed in `sameAs` without anyone
 noticing. It is generalized here for public use, with no site-specific or
 CMS-specific rules.
+
+## Learn more
+
+These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+
+- [O que é entidade?](https://lucasferrazseo.com/glossario/entidade/) (glossary entry, Lucas Ferraz SEO): what an entity is for Google and AI systems, and how it differs from a keyword.
+- [Como uma entidade no Knowledge Graph se consolida](https://lucasferraz.com/blog/entidade-no-knowledge-graph/) (article on lucasferraz.com): how Google recognizes an entity, with sameAs, confirming sources, Wikidata and the Knowledge Graph Search API.
+- [Como conferir o item certo do Wikidata antes do sameAs](https://lucasferraz.com/blog/conferir-item-do-wikidata/) (article on lucasferraz.com): how to find and confirm the Wikidata QID before adding it to sameAs, including batch checks through the API.
+
+## Related repositories
+
+Other open source repositories by the same author:
+
+- [jsonld-graph-check](https://github.com/LucasFerrazSEO/jsonld-graph-check): CLI that validates a JSON-LD @graph: duplicate @id, dangling references, isolated nodes.
+- [structured-data-json-ld](https://github.com/LucasFerrazSEO/structured-data-json-ld): JSON-LD templates organized by type of website and page, each a complete @graph.
+- [schema-org-templates-br](https://github.com/LucasFerrazSEO/schema-org-templates-br): JSON-LD templates for Brazilian businesses and publishers.
+- [faq-schema-parity-check](https://github.com/LucasFerrazSEO/faq-schema-parity-check): CLI that compares the visible FAQ in the HTML with the FAQPage in the JSON-LD.
+- [ai-readiness-check](https://github.com/LucasFerrazSEO/ai-readiness-check): CLI that scores a site's technical readiness for AI search (llms.txt, AI bots in robots.txt, entity schema).
 
 ## Contributing
 

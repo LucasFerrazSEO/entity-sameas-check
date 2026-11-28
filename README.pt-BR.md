@@ -1,4 +1,4 @@
-[English](README.md) · **Português (Brasil)**
+[English](README.md) · **Português (Brasil)** · [Español](README.es.md)
 
 # entity-sameas-check
 
@@ -21,6 +21,8 @@ rastreio, cruza os itens do Wikidata pela API pública do Wikidata e compara
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Limitações](#limitações)
 - [Método e origem](#método-e-origem)
+- [Saiba mais](#saiba-mais)
+- [Repositórios relacionados](#repositórios-relacionados)
 - [Como contribuir](#como-contribuir)
 - [Autor](#autor)
 - [Licença](#licença)
@@ -233,6 +235,24 @@ Person de [lucasferrazseo.com](https://lucasferrazseo.com) e
 item do Wikidata apagado que continuava listado no `sameAs` sem ninguém
 perceber. Foi generalizada aqui para uso público, sem nenhuma regra
 específica de site ou CMS.
+
+## Saiba mais
+
+Estas páginas explicam o assunto com mais profundidade.
+
+- [O que é entidade?](https://lucasferrazseo.com/glossario/entidade/) (verbete do glossário da Lucas Ferraz SEO): o que é entidade para o Google e as IAs e a diferença para palavra-chave.
+- [Como uma entidade no Knowledge Graph se consolida](https://lucasferraz.com/blog/entidade-no-knowledge-graph/) (artigo no lucasferraz.com): como o Google reconhece uma entidade, com sameAs, fontes que confirmam, Wikidata e a Knowledge Graph Search API.
+- [Como conferir o item certo do Wikidata antes do sameAs](https://lucasferraz.com/blog/conferir-item-do-wikidata/) (artigo no lucasferraz.com): como achar e conferir o QID do Wikidata antes do sameAs, com checagem em lote pela API.
+
+## Repositórios relacionados
+
+Outros repositórios de código aberto do mesmo autor:
+
+- [jsonld-graph-check](https://github.com/LucasFerrazSEO/jsonld-graph-check): CLI que valida um @graph JSON-LD: @id duplicado, referência solta, nó isolado.
+- [structured-data-json-ld](https://github.com/LucasFerrazSEO/structured-data-json-ld): Modelos de JSON-LD organizados por tipo de site e de página, cada um com um @graph completo.
+- [schema-org-templates-br](https://github.com/LucasFerrazSEO/schema-org-templates-br): Modelos de JSON-LD para negócios e publishers brasileiros.
+- [faq-schema-parity-check](https://github.com/LucasFerrazSEO/faq-schema-parity-check): CLI que compara o FAQ visível no HTML com o FAQPage do JSON-LD.
+- [ai-readiness-check](https://github.com/LucasFerrazSEO/ai-readiness-check): CLI que pontua a prontidão técnica de um site para a busca com IA (llms.txt, bots de IA no robots.txt, schema de entidade).
 
 ## Como contribuir
 
