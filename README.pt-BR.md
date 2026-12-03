@@ -13,8 +13,27 @@ rastreio, cruza os itens do Wikidata pela API pública do Wikidata e compara
 
 Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Verificador de sameAs e de consistência de entidades no JSON-LD em linha de comando |
+| Para quem é | Donos de sites que publicam entidades Organization e Person no JSON-LD, como o site da empresa e o site do fundador |
+| Problema que resolve | A lista de sameAs é escrita uma vez e esquecida enquanto perfis, contas e itens do Wikidata mudam, e a mesma entidade pode se dividir em dois @id |
+| O que verifica | Descoberta de entidades no JSON-LD, higiene do sameAs (duplicadas, http, parâmetros de rastreamento), status das URLs de perfil, conferência no Wikidata, consistência de name, url e @id entre páginas |
+| Entrada | URL de página ao vivo, várias URLs (`--urls`) ou arquivo HTML local |
+| Saída | Relatório no terminal, JSON (`--json`), código de saída 1 com ATENÇÃO ou FAIL no modo `--strict` |
+| Requisitos | Python 3.9+, requests |
+| Onde roda | Faz requisições HTTP às URLs de perfil e à API pública do Wikidata, com modo `--offline` para arquivo local |
+| Idioma do relatório | Português do Brasil |
+| Limitações | Não executa JavaScript, e o status do perfil depende de como cada rede trata requisições automatizadas |
+| Licença | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Como citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Sumário
 
+- [Resumo rápido](#resumo-rápido)
 - [Contexto](#contexto)
 - [O que a ferramenta verifica](#o-que-a-ferramenta-verifica)
 - [Requisitos](#requisitos)

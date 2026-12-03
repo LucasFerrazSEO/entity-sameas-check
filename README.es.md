@@ -15,8 +15,27 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 
 La herramienta imprime su informe en portugués de Brasil.
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Verificador de sameAs y de consistencia de entidades en el JSON-LD en línea de comandos |
+| Para quién es | Dueños de sitios que publican entidades Organization y Person en el JSON-LD, como el sitio de la empresa y el de su fundador |
+| Problema que resuelve | La lista de sameAs se escribe una vez y se olvida mientras perfiles, cuentas e ítems de Wikidata cambian, y una misma entidad puede dividirse en dos @id |
+| Qué verifica | Descubrimiento de entidades en el JSON-LD, higiene del sameAs (duplicadas, http, parámetros de seguimiento), estado de las URL de perfil, verificación en Wikidata, consistencia de name, url y @id entre páginas |
+| Entrada | URL de una página en vivo, varias URL (`--urls`) o archivo HTML local |
+| Salida | Informe en la terminal, JSON (`--json`), código de salida 1 ante ATENÇÃO o FAIL con `--strict` |
+| Requisitos | Python 3.9+, requests |
+| Dónde se ejecuta | Hace solicitudes HTTP a las URL de perfil y a la API pública de Wikidata, con modo `--offline` para archivos locales |
+| Idioma del informe | Portugués de Brasil |
+| Limitaciones | No ejecuta JavaScript, y el estado del perfil depende de cómo cada red trata las solicitudes automatizadas |
+| Licencia | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Cómo citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Antecedentes](#antecedentes)
 - [Qué verifica](#qué-verifica)
 - [Requisitos](#requisitos)

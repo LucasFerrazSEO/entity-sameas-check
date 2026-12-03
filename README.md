@@ -14,8 +14,27 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 
 The tool prints its report in Brazilian Portuguese.
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Command-line sameAs and entity consistency checker for JSON-LD |
+| Who it is for | Owners of sites that publish Organization and Person entities in JSON-LD, such as a company site and its founder's site |
+| Problem it solves | sameAs lists are written once and forgotten while profiles, accounts and Wikidata items change, and one entity can split across two @id values |
+| What it checks | Entity discovery in JSON-LD, sameAs hygiene (duplicates, http, tracking parameters), profile URL status, Wikidata cross-check, name, url and @id consistency across pages |
+| Input | Live page URL, several URLs (`--urls`) or local HTML file |
+| Output | Terminal report, JSON (`--json`), exit code 1 on ATENÇÃO or FAIL with `--strict` |
+| Requirements | Python 3.9+, requests |
+| Runs on | Makes HTTP requests to profile URLs and to the public Wikidata API, with an `--offline` mode for local files |
+| Report language | Brazilian Portuguese |
+| Limitations | It does not execute JavaScript, and profile status depends on how each network treats automated requests |
+| License | MIT |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| How to cite | `Cite this repository` (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [Background](#background)
 - [What it checks](#what-it-checks)
 - [Requirements](#requirements)
