@@ -10,6 +10,8 @@ JSON-LD. It checks whether each profile URL still answers, flags duplicated,
 `http` and tracking-parameter URLs, cross-checks Wikidata items through the
 public Wikidata API and compares `name`, `url` and `@id` across pages.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 The tool prints its report in Brazilian Portuguese.
 
 ## Contents

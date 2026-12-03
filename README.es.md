@@ -11,6 +11,8 @@ todavía responde, señala URL duplicadas, con `http` y con parámetros de
 seguimiento, contrasta los elementos de Wikidata mediante la API pública de
 Wikidata y compara `name`, `url` y `@id` entre páginas.
 
+Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+
 La herramienta imprime su informe en portugués de Brasil.
 
 ## Contenido

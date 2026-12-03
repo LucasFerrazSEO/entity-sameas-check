@@ -11,6 +11,8 @@ ainda responde, aponta URL duplicada, com `http` ou com parâmetro de
 rastreio, cruza os itens do Wikidata pela API pública do Wikidata e compara
 `name`, `url` e `@id` entre páginas.
 
+Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+
 ## Sumário
 
 - [Contexto](#contexto)
