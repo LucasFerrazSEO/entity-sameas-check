@@ -28,7 +28,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Idioma do relatório | Português do Brasil |
 | Limitações | Não executa JavaScript, e o status do perfil depende de como cada rede trata requisições automatizadas |
 | Licença | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
 | Como citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Sumário
